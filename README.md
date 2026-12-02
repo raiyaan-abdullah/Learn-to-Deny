@@ -116,8 +116,10 @@ We used these hyperparameters in our experiments, but they may be adjusted as ne
     author    = {Abdullah, Raiyaan and Azad, Shehreen and Rawat, Yogesh Singh},
     title     = {Learning to Deny: Action Denial in Multimodal Large Language Models},
     booktitle = {Computer Vision -- ECCV 2026},
+    year      = {2026},
     publisher = {Springer Nature Switzerland},
     address   = {Cham},
-    pages     = {}
+    pages     = {183--204},
+    isbn      = {978-3-032-37258-1}
 }
 ```
